@@ -17,7 +17,7 @@ const PRODUCTOS = [
     categoria: "Hogar",
     etiqueta: "Nuevo",
     descripcion: "Gran capacidad de 10 L, 2400 W y pantalla táctil. Cocina más saludable con menos aceite. Incluye 100 papeles para freidora de regalo.",
-    imagen: "img/freidora-aire.jpg",
+    imagen: "freidora-aire.jpg",
     whatsapp: "Hola, me interesa la Freidora de Aire 10 L a $140.000. ¿Está disponible?"
   },
   {
@@ -27,7 +27,7 @@ const PRODUCTOS = [
     categoria: "Tecnologia",
     etiqueta: "Navidad",
     descripcion: "Conexión inalámbrica, vibración envolvente, alta precisión y batería de larga duración. Colores disponibles: blanco, azul y negro.",
-    imagen: "img/control-ps5.jpg",
+    imagen: "control-ps5.jpg",
     whatsapp: "Hola, me interesa el Control Inalámbrico para PS5 a $170.000. ¿Está disponible?"
   },
   {
@@ -37,7 +37,7 @@ const PRODUCTOS = [
     categoria: "Tecnologia",
     etiqueta: "Nuevo",
     descripcion: "Teclado retroiluminado RGB, mouse de alta precisión y audífonos con sonido envolvente y micrófono. Conexión USB para PC y consolas.",
-    imagen: "img/combo-gamer.jpg",
+    imagen: "combo-gamer.jpg",
     whatsapp: "Hola, me interesa el Combo Gamer JG1200 a $110.000. ¿Está disponible?"
   },
   {
@@ -47,7 +47,7 @@ const PRODUCTOS = [
     categoria: "Tecnologia",
     etiqueta: "Nuevo",
     descripcion: "620 juegos clásicos incorporados, dos controles incluidos. Se conecta a tu TV y queda lista para jugar. Diversión para toda la familia.",
-    imagen: "img/consola-retro.jpg",
+    imagen: "consola-retro.jpg",
     whatsapp: "Hola, me interesa la Consola Retro Mini de 620 juegos a $70.000. ¿Está disponible?"
   },
   {
@@ -57,7 +57,7 @@ const PRODUCTOS = [
     categoria: "Belleza",
     etiqueta: "Nuevo",
     descripcion: "Compresión de calor y masaje profundo con 3 niveles de intensidad. Alivia la tensión de manos y muñecas. Pantalla digital, recargable por USB.",
-    imagen: "img/masajeador-munecas.jpg",
+    imagen: "masajeador-munecas.jpg",
     whatsapp: "Hola, me interesa el Masajeador Eléctrico para Manos y Muñecas a $55.000. ¿Está disponible?"
   },
   {
@@ -67,7 +67,7 @@ const PRODUCTOS = [
     categoria: "Belleza",
     etiqueta: "Nuevo",
     descripcion: "Espuma viscoelástica (memory foam) que alinea cuello y columna. Dos alturas de soporte y tela transpirable para un descanso profundo.",
-    imagen: "img/almohada-ergonomica.jpg",
+    imagen: "almohada-ergonomica.jpg",
     whatsapp: "Hola, me interesa la Almohada Ergonómica Viscoelástica a $65.000. ¿Está disponible?"
   },
   {
@@ -77,7 +77,7 @@ const PRODUCTOS = [
     categoria: "Niños",
     etiqueta: "Regalo ideal",
     descripcion: "Ligera, segura y resistente. Desarrolla el equilibrio y la coordinación de niños de 2 a 5 años. Colores: negro, azul, rojo, rosado y blanco.",
-    imagen: "img/bicicleta-balance.jpg",
+    imagen: "bicicleta-balance.jpg",
     whatsapp: "Hola, me interesa la Bicicleta de Balance a $100.000. ¿Está disponible?"
   },
   {
@@ -87,7 +87,7 @@ const PRODUCTOS = [
     categoria: "Niños",
     etiqueta: "Regalo ideal",
     descripcion: "Scooter de 3 ruedas, estable y con manubrio de altura ajustable. Perfecto para que los más pequeños jueguen con seguridad.",
-    imagen: "img/scooter-infantil.jpg",
+    imagen: "scooter-infantil.jpg",
     whatsapp: "Hola, me interesa el Scooter Infantil a $140.000. ¿Está disponible?"
   },
   {
@@ -97,7 +97,7 @@ const PRODUCTOS = [
     categoria: "Hogar",
     etiqueta: "Nuevo",
     descripcion: "Set de 52 piezas en acero inoxidable apto para alimentos: cortadores, molde para huevo, tenedores y palillos decorativos. Ideal para loncheras.",
-    imagen: "img/cortador-figuras.jpg",
+    imagen: "cortador-figuras.jpg",
     whatsapp: "Hola, me interesa el Cortador de Figuras y Moldes para Comida a $70.000. ¿Está disponible?"
   },
   {
@@ -107,7 +107,7 @@ const PRODUCTOS = [
     categoria: "Hogar",
     etiqueta: "Entrega inmediata",
     descripcion: "8 ganchos para utensilios, 2 recipientes inferiores, compartimentos superiores y barra frontal. Diseño moderno que aprovecha cada espacio.",
-    imagen: "img/organizador-cocina.jpg",
+    imagen: "organizador-cocina.jpg",
     whatsapp: "Hola, me interesa el Organizador de Cocina de Pared a $40.000. ¿Está disponible?"
   },
   {
@@ -116,7 +116,7 @@ const PRODUCTOS = [
     precio: "$20.000",
     categoria: "Hogar",
     descripcion: "Protección silenciosa, sin químicos ni olores. Con luz LED nocturna, ideal para dormitorios, habitaciones de niños u oficina.",
-    imagen: "img/matamosquitos-ultrasonico.jpg",
+    imagen: "matamosquitos-ultrasonico.jpg",
     whatsapp: "Hola, me interesa el Matamosquitos Ultrasónico con Luz LED a $20.000. ¿Está disponible?"
   },
   {
@@ -125,7 +125,7 @@ const PRODUCTOS = [
     precio: "$50.000",
     categoria: "Hogar",
     descripcion: "Elimina mosquitos e insectos al instante, sin químicos. Recargable por USB, con luz LED nocturna, base y malla de seguridad.",
-    imagen: "img/raqueta-electrica.jpg",
+    imagen: "raqueta-electrica.jpg",
     whatsapp: "Hola, me interesa la Raqueta Eléctrica Antimosquitos a $50.000. ¿Está disponible?"
   },
   {
@@ -135,7 +135,7 @@ const PRODUCTOS = [
     categoria: "Hogar",
     etiqueta: "Navidad",
     descripcion: "Edición navideña con diseño único. Tela resistente y fácil de limpiar. Precio por unidad.",
-    imagen: "img/delantal-navideno.jpg",
+    imagen: "delantal-navideno.jpg",
     whatsapp: "Hola, me interesa el Delantal Decorativo Navideño a $25.000. ¿Está disponible?"
   },
   {
