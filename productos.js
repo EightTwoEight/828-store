@@ -139,6 +139,169 @@ const PRODUCTOS = [
     whatsapp: "Hola, me interesa el Delantal Decorativo Navideño a $25.000. ¿Está disponible?"
   },
   {
+    id: 25,
+    nombre: "Smartwatch Ultra 2 (T900)",
+    precio: "$40.000",
+    categoria: "Tecnologia",
+    etiqueta: "Oferta",
+    descripcion: "Llamadas, notificaciones, frecuencia cardíaca, pasos, sueño y modos deportivos. Compatible con Android y iPhone. Incluye 2 correas (negra y blanca) y cargador magnético. Promo: 2 relojes por $70.000 hasta el 24 de diciembre.",
+    imagen: "smartwatch-ultra-2.jpg",
+    whatsapp: "Hola, me interesa el Smartwatch Ultra 2 (T900) a $40.000. ¿Está disponible?"
+  },
+  {
+    id: 26,
+    nombre: "Combo Navideño: Tren + Tapete",
+    precio: "$99.000",
+    categoria: "Niños",
+    etiqueta: "Navidad",
+    descripcion: "Tren eléctrico navideño con luces, sonido y humo (22 piezas, desde 3 años) + tapete navideño decorativo. El regalo perfecto para esta Navidad.",
+    imagen: "combo-navideno-tren-tapete.jpg",
+    whatsapp: "Hola, me interesa el Combo Navideño (Tren + Tapete) a $99.000. ¿Está disponible?"
+  },
+  {
+    id: 27,
+    nombre: "Carro Eléctrico Drift Infantil",
+    precio: "$400.000",
+    categoria: "Niños",
+    etiqueta: "Regalo ideal",
+    descripcion: "Eléctrico recargable con función drift (giro 360°), cinturón de seguridad, luces LED y música integrada. Colores: blanco y rojo.",
+    imagen: "carro-drift-infantil.jpg",
+    whatsapp: "Hola, me interesa el Carro Eléctrico Drift Infantil a $400.000. ¿Está disponible?"
+  },
+  {
+    id: 28,
+    nombre: "Celular Interactivo Infantil",
+    precio: "$110.000",
+    categoria: "Niños",
+    etiqueta: "Regalo ideal",
+    descripcion: "Doble cámara para fotos y videos, juegos, música, alarma y reloj. Funda de silicona 3D antigolpes. Diseños de dinosaurio y unicornio.",
+    imagen: "celular-infantil.jpg",
+    whatsapp: "Hola, me interesa el Celular Interactivo Infantil a $110.000. ¿Está disponible?"
+  },
+  {
+    id: 29,
+    nombre: "Aspirador Nasal para Bebés",
+    precio: "$55.000",
+    categoria: "Niños",
+    descripcion: "Elimina suavemente la secreción nasal. 3 niveles de succión, bajo ruido y recargable por USB. Incluye 2 boquillas de silicona y cepillo de limpieza.",
+    imagen: "aspirador-nasal.jpg",
+    whatsapp: "Hola, me interesa el Aspirador Nasal para Bebés a $55.000. ¿Está disponible?"
+  },
+  {
+    id: 30,
+    nombre: "Portarretrato Digital Frameo 10.1\"",
+    precio: "$260.000",
+    categoria: "Tecnologia",
+    etiqueta: "Regalo ideal",
+    descripcion: "Pantalla táctil HD de 10.1\", WiFi y 32 GB. Envía fotos y videos desde tu celular con la app Frameo. Rotación automática, para pared o mesa.",
+    imagen: "portarretrato-digital.jpg",
+    whatsapp: "Hola, me interesa el Portarretrato Digital Frameo a $260.000. ¿Está disponible?"
+  },
+  {
+    id: 31,
+    nombre: "Consola de Videojuegos Portátil 500 en 1",
+    precio: "$90.000",
+    categoria: "Tecnologia",
+    etiqueta: "Nuevo",
+    descripcion: "Pantalla HD de 3.5\", 500 juegos, control adicional para dos jugadores y conexión a TV. Batería de larga duración.",
+    imagen: "consola-portatil.jpg",
+    whatsapp: "Hola, me interesa la Consola de Videojuegos Portátil 500 en 1 a $90.000. ¿Está disponible?"
+  },
+  {
+    id: 32,
+    nombre: "Compresor de Aire Portátil",
+    precio: "$75.000",
+    categoria: "Tecnologia",
+    descripcion: "Inflado rápido para carros, motos y bicicletas. También infla balones. Se conecta a 12V del automóvil e incluye boquillas.",
+    imagen: "compresor-aire.jpg",
+    whatsapp: "Hola, me interesa el Compresor de Aire Portátil a $75.000. ¿Está disponible?"
+  },
+  {
+    id: 33,
+    nombre: "Nebulizador Portátil Mesh",
+    precio: "$45.000",
+    categoria: "Tecnologia",
+    descripcion: "Compacto, ligero y silencioso. Recargable por USB. Incluye mascarillas para adulto y niño.",
+    imagen: "nebulizador-portatil.jpg",
+    whatsapp: "Hola, me interesa el Nebulizador Portátil Mesh a $45.000. ¿Está disponible?"
+  },
+  {
+    id: 34,
+    nombre: "Sellador al Vacío Portátil",
+    precio: "$65.000",
+    categoria: "Hogar",
+    etiqueta: "Nuevo",
+    descripcion: "Conserva la frescura de tus alimentos por más tiempo y evita la humedad. Portátil, ligero y recargable por USB.",
+    imagen: "sellador-al-vacio.jpg",
+    whatsapp: "Hola, me interesa el Sellador al Vacío Portátil a $65.000. ¿Está disponible?"
+  },
+  {
+    id: 35,
+    nombre: "Mesa Auxiliar de Diseño Moderno",
+    precio: "$80.000",
+    categoria: "Hogar",
+    etiqueta: "Navidad",
+    descripcion: "Superficie de madera con estructura metálica resistente y base estable antideslizante. Ideal para sala, dormitorio u oficina.",
+    imagen: "mesa-auxiliar.jpg",
+    whatsapp: "Hola, me interesa la Mesa Auxiliar de Diseño Moderno a $80.000. ¿Está disponible?"
+  },
+  {
+    id: 36,
+    nombre: "Soporte de Pared para Televisor",
+    precio: "$45.000",
+    categoria: "Hogar",
+    descripcion: "Para TV de 14\" a 55\", soporta hasta 40 kg. Brazo articulado para inclinar, girar, acercar o alejar el televisor.",
+    imagen: "soporte-tv.jpg",
+    whatsapp: "Hola, me interesa el Soporte de Pared para Televisor a $45.000. ¿Está disponible?"
+  },
+  {
+    id: 37,
+    nombre: "Prensa Francesa 1000 ml",
+    precio: "$55.000",
+    categoria: "Hogar",
+    descripcion: "Acero inoxidable y vidrio, filtro de alta calidad. Prepara café intenso, té o infusiones.",
+    imagen: "prensa-francesa.jpg",
+    whatsapp: "Hola, me interesa la Prensa Francesa 1000 ml a $55.000. ¿Está disponible?"
+  },
+  {
+    id: 38,
+    nombre: "Tapete Navideño",
+    precio: "$12.000",
+    categoria: "Hogar",
+    etiqueta: "Navidad",
+    descripcion: "Diseños navideños decorativos y funcionales, ideales para el hogar. Precio por unidad.",
+    imagen: "tapete-navideno.jpg",
+    whatsapp: "Hola, me interesa el Tapete Navideño a $12.000. ¿Está disponible?"
+  },
+  {
+    id: 39,
+    nombre: "Soporte Adhesivo para Sandalias",
+    precio: "$20.000",
+    categoria: "Hogar",
+    descripcion: "Instalación sin perforaciones, firme y resistente. Ideal para baño, habitación o entrada. Varios colores. Precio por soporte.",
+    imagen: "soporte-sandalias.jpg",
+    whatsapp: "Hola, me interesa el Soporte Adhesivo para Sandalias a $20.000. ¿Está disponible?"
+  },
+  {
+    id: 40,
+    nombre: "Maleta Deportiva T60",
+    precio: "$60.000",
+    categoria: "Deporte",
+    etiqueta: "Nuevo",
+    descripcion: "Amplia y resistente, con bolsillo lateral para zapatos y correa ajustable. Ideal para gimnasio y viajes. 5 colores: morado, negro, verde, gris y rosado.",
+    imagen: "maleta-deportiva-t60.jpg",
+    whatsapp: "Hola, me interesa la Maleta Deportiva T60 a $60.000. ¿Está disponible?"
+  },
+  {
+    id: 41,
+    nombre: "Banda para Glúteos con Pesas",
+    precio: "$40.000",
+    categoria: "Deporte",
+    descripcion: "Activa y fortalece glúteos, mejora la fuerza y estabiliza el core. Cómoda y antideslizante, ideal para entrenar en casa.",
+    imagen: "banda-gluteos.jpg",
+    whatsapp: "Hola, me interesa la Banda para Glúteos con Pesas a $40.000. ¿Está disponible?"
+  },
+  {
     id: 7,
     nombre: "Limpiador de Ventanas Magnético",
     precio: "$45.000",
