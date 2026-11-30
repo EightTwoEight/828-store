@@ -302,14 +302,123 @@ const PRODUCTOS = [
     whatsapp: "Hola, me interesa la Banda para Glúteos con Pesas a $40.000. ¿Está disponible?"
   },
   {
+    id: 42,
+    nombre: "Tensiómetro Digital de Brazo x2",
+    precio: "$99.000",
+    categoria: "Tecnologia",
+    etiqueta: "Oferta",
+    descripcion: "Promo: 2 tensiómetros digitales de brazo por $99.000. Medición precisa, fácil de usar y con memoria de registros. Ideal para toda la familia.",
+    imagen: "tensiometros-x2.jpg",
+    whatsapp: "Hola, me interesa la promo de 2 Tensiómetros Digitales de Brazo a $99.000. ¿Está disponible?"
+  },
+  {
+    id: 43,
+    nombre: "Smartwatch Mini 10 (41 mm)",
+    precio: "$58.000",
+    categoria: "Tecnologia",
+    etiqueta: "Nuevo",
+    descripcion: "Pantalla táctil, notificaciones de llamadas y mensajes, modos deportivos. Incluye 8 correas de colores y cargador magnético.",
+    imagen: "smartwatch-mini-10.jpg",
+    whatsapp: "Hola, me interesa el Smartwatch Mini 10 a $58.000. ¿Está disponible?"
+  },
+  {
+    id: 44,
+    nombre: "Combo Audífonos Inalámbricos + Case",
+    precio: "$80.000",
+    categoria: "Tecnologia",
+    etiqueta: "Navidad",
+    descripcion: "Audio de alta calidad, Bluetooth estable, control táctil y micrófono incorporado. Compatibles con iPhone. De obsequio: case en silicona (colores sujetos a disponibilidad).",
+    imagen: "combo-audifonos.jpg",
+    whatsapp: "Hola, me interesa el Combo de Audífonos Inalámbricos + Case a $80.000. ¿Está disponible?"
+  },
+  {
+    id: 45,
+    nombre: "Consola Retro Inalámbrica Game Stick 4K",
+    precio: "$100.000",
+    categoria: "Tecnologia",
+    etiqueta: "Nuevo",
+    descripcion: "Salida 4K Ultra HD, 2 controles inalámbricos incluidos y gran variedad de juegos retro. Conexión plug & play a tu TV.",
+    imagen: "consola-game-stick-4k.jpg",
+    whatsapp: "Hola, me interesa la Consola Retro Inalámbrica Game Stick 4K a $100.000. ¿Está disponible?"
+  },
+  {
+    id: 46,
+    nombre: "CarPlay para Moto con Cámaras",
+    precio: "$400.000",
+    categoria: "Tecnologia",
+    etiqueta: "Nuevo",
+    descripcion: "Pantalla touch HD con CarPlay y Android Auto inalámbricos, GPS y Bluetooth. Resistente al agua (IP67). Incluye cámara frontal y trasera.",
+    imagen: "carplay-moto.jpg",
+    whatsapp: "Hola, me interesa el CarPlay para Moto con Cámaras a $400.000. ¿Está disponible?"
+  },
+  {
+    id: 47,
+    nombre: "Depiladora Eléctrica Doble Cabezal",
+    precio: "$30.000",
+    categoria: "Belleza",
+    etiqueta: "Nuevo",
+    descripcion: "Depilación práctica y sin dolor para piernas, axilas, bikini y rostro. Doble cabezal, recargable por USB, compacta y liviana.",
+    imagen: "depiladora-electrica.jpg",
+    whatsapp: "Hola, me interesa la Depiladora Eléctrica Doble Cabezal a $30.000. ¿Está disponible?"
+  },
+  {
+    id: 48,
+    nombre: "Cojín Ortopédico para Piernas",
+    precio: "$35.000",
+    categoria: "Belleza",
+    etiqueta: "Navidad",
+    descripcion: "Alinea la columna, reduce la presión en las articulaciones y brinda mayor descanso. Promo: 2 unidades por $60.000.",
+    imagen: "cojin-ortopedico.jpg",
+    whatsapp: "Hola, me interesa el Cojín Ortopédico para Piernas a $35.000. ¿Está disponible?"
+  },
+  {
+    id: 49,
+    nombre: "Triciclo Caminador Moto Vespa",
+    precio: "$150.000",
+    categoria: "Niños",
+    etiqueta: "Regalo ideal",
+    descripcion: "Con luces LED y sonido integrado. Plástico de alta calidad y ensamblaje sencillo. Soporta hasta 45 kg. Medidas aprox. 45 x 53 cm. Colores: rosado, morado y verde.",
+    imagen: "triciclo-vespa.jpg",
+    whatsapp: "Hola, me interesa el Triciclo Caminador Moto Vespa a $150.000. ¿Está disponible?"
+  },
+  {
+    id: 50,
+    nombre: "Hidrolavadora Portátil Eléctrica",
+    precio: "$150.000",
+    categoria: "Hogar",
+    etiqueta: "Nuevo",
+    descripcion: "Bomba de alta presión que ahorra agua. Ideal para carro, moto, bicicleta, patios y fachadas. Conexión 12V. Incluye manguera, pistola, cepillo y accesorios.",
+    imagen: "hidrolavadora-portatil.jpg",
+    whatsapp: "Hola, me interesa la Hidrolavadora Portátil Eléctrica a $150.000. ¿Está disponible?"
+  },
+  {
+    id: 51,
+    nombre: "Mata Zancudos LED",
+    precio: "$20.000",
+    categoria: "Hogar",
+    descripcion: "Luz UV que atrae y elimina zancudos, moscas y otros insectos voladores. Sin químicos ni olores, bajo consumo (4W). Se conecta directo al enchufe.",
+    imagen: "mata-zancudos-led.jpg",
+    whatsapp: "Hola, me interesa el Mata Zancudos LED a $20.000. ¿Está disponible?"
+  },
+  {
+    id: 52,
+    nombre: "Termo Shaker 30 oz con Mezclador",
+    precio: "$100.000",
+    categoria: "Deporte",
+    etiqueta: "Navidad",
+    descripcion: "Conserva el frío hasta 30 h y el calor hasta 8 h. Antiderrames, con compartimento para proteína y mezclador integrado. Colores: azul, morado, gris y negro.",
+    imagen: "termo-shaker.jpg",
+    whatsapp: "Hola, me interesa el Termo Shaker 30 oz con Mezclador a $100.000. ¿Está disponible?"
+  },
+  {
     id: 7,
     nombre: "Limpiador de Ventanas Magnético",
-    precio: "$45.000",
+    precio: "$35.000",
     categoria: "Hogar",
     etiqueta: "Más vendido",
     descripcion: "Limpia ambos lados a la vez. Ideal para ventanas y espejos. Fácil de usar. Acabado impecable.",
-    imagen: "https://i.ibb.co/nMDfQ57N/Whats-App-Image-2026-06-23-at-1-34-03-PM.jpg",
-    whatsapp: "Hola, me interesa el Limpiador de Ventanas Magnético a $45.000. ¿Está disponible?"
+    imagen: "limpiavidrios-magnetico.jpg",
+    whatsapp: "Hola, me interesa el Limpiador de Ventanas Magnético a $35.000. ¿Está disponible?"
   },
   {
     id: 10,
